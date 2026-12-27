@@ -1206,25 +1206,43 @@
         </article>
 
         <!-- Project 4: Fraud Detection (Playground Series S6E11) -->
-        <article class="project-card">
-          <div>
-            <div class="project-badge-row">
-              <span class="project-tag">Kaggle · Classification</span>
-              <span class="project-score-badge">OOF AUC: 0.95039</span>
-            </div>
+        <article class="project-card full-span">
+          <div class="project-badge-row">
+            <span class="project-tag">Kaggle · Classification</span>
+            <span class="project-score-badge">OOF AUC: 0.95039 &nbsp;|&nbsp; 5-Fold Stratified</span>
+          </div>
 
-            <h3 class="project-title">Transaction Fraud Detection</h3>
-            <p class="project-desc">
-              Built a binary classification pipeline for Kaggle Playground Series S6E11 using digit-level feature extraction across six continuous variables and nested 5-fold m-estimate target encoding to prevent leakage. Blended shallow LightGBM (3 leaves), depth-2 XGBoost, and a logit-space logistic regression model to reach a 5-fold OOF ROC AUC of <strong>0.95039</strong>.
-            </p>
-            <div class="project-kpi-row">
-              <div class="kpi-pill">
-                <div class="kpi-num">0.95039</div>
-                <div class="kpi-lbl">Logit Blend AUC</div>
+          <div class="project-split">
+            <div>
+              <h3 class="project-title">Transaction Fraud Detection</h3>
+              <p class="project-desc">
+                Built a binary classification pipeline for Kaggle Playground Series S6E11 using digit-level feature extraction across six continuous variables and nested 5-fold m-estimate target encoding to prevent leakage. Blended shallow LightGBM (3 leaves), depth-2 XGBoost, and a logit-space logistic regression model to reach a 5-fold OOF ROC AUC of <strong>0.95039</strong>.
+              </p>
+
+              <div class="project-kpi-row">
+                <div class="kpi-pill">
+                  <div class="kpi-num">0.95039</div>
+                  <div class="kpi-lbl">Logit Blend AUC</div>
+                </div>
+                <div class="kpi-pill">
+                  <div class="kpi-num">0.95022</div>
+                  <div class="kpi-lbl">LightGBM-3 AUC</div>
+                </div>
+                <div class="kpi-pill">
+                  <div class="kpi-num">0.95006</div>
+                  <div class="kpi-lbl">XGBoost-2 AUC</div>
+                </div>
+                <div class="kpi-pill">
+                  <div class="kpi-num">0.94914</div>
+                  <div class="kpi-lbl">GLM Logit AUC</div>
+                </div>
               </div>
-              <div class="kpi-pill">
-                <div class="kpi-num">0.95022</div>
-                <div class="kpi-lbl">Best Single (LGB-3)</div>
+
+              <div class="tag-row">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">LightGBM &amp; XGBoost</span>
+                <span class="tech-chip">Target Encoding</span>
+                <span class="tech-chip">Logit Ensembling</span>
               </div>
             </div>
 
@@ -1233,14 +1251,9 @@
               <div class="proof-caption">5-Fold Stratified OOF · ROC AUC: <strong>0.95039</strong></div>
             </div>
           </div>
-
-          <div class="tag-row">
-            <span class="tech-chip">Python</span>
-            <span class="tech-chip">LightGBM &amp; XGBoost</span>
-            <span class="tech-chip">Target Encoding</span>
-            <span class="tech-chip">Logit Ensembling</span>
-          </div>
         </article>
+
+
 
         <!-- Project 5: Personal Scientific Computing & Physical Systems Modeling -->
         <article class="project-card full-span">
